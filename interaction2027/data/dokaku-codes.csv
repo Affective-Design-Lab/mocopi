@@ -1,0 +1,12 @@
+﻿motion,SAT_short,SAT,S,A,T,meikyutei,light_dark,slow_quick,stability,video
+M01,HEF,H1-E1-F2,H1,E1,F2,暗○○,暗,○,○,media/M01.mp4
+M02,LCB,L2-C1-B2,L2,C1,B2,暗緩揺,暗,緩,揺,media/M02.mp4
+M03,HET,H1-E1-T0,H1,E1,T0,明○○,明,○,○,media/M03.mp4
+M04,LAB,L1-A0-B1,L1,A0,B1,○緩○,○,緩,○,media/M04.mp4
+M05,HEB,H2-E2-B2,H2,E2,B2,明急定,明,急,定,media/M05.mp4
+M06,SAF,S0-A0-F1,S0,A0,F1,○緩揺,○,緩,揺,media/M06.mp4
+M07,LCB,L2-C2-B2,L2,C2,B2,○緩揺,○,緩,揺,media/M07.mp4
+M08,LCB,L2-C2-B1,L2,C2,B1,暗緩揺,暗,緩,揺,media/M08.mp4
+M09,HEF,H2-E2-F2,H2,E2,F2,明○定,明,○,定,media/M09.mp4
+M10,LCF,L1-C1-F1,L1,C1,F1,暗緩揺,暗,緩,揺,media/M10.mp4
+M11,SCT,S0-C2-T0,S0,C2,T0,暗緩揺,暗,緩,揺,media/M11.mp4

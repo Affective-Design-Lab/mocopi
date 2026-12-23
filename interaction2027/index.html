@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>動格コード一覧：11人の歩行</title>
+<meta name="claude:search" content="論文「「動格」の表現方法の基礎検討」の公開資料。11人の歩行を黒いマネキンの動画で並べ、それぞれにSATと明急定の2種類の動格コードを添えた一覧ページ。暗い背景に歩くマネキンが並び、番号・コード・速さなどの順に並べ替え、選ぶと大きく再生してコードの意味を読める。論文の付属資料。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><span>11人の歩き方と、</span><span>動格コード</span></h1>
+  <p>動格（どうかく）は、同じ動作に表れる個人の特徴です。同じ姿のマネキンで歩き方だけを見比べ、その特徴を表す2種類のコードを読めます。</p>
+  <nav class="tabs" aria-label="公開資料"><a href="./" aria-current="page">映像と動格コード</a><a href="focus.html">着目点の代表回答</a><a href="impression.html">印象タグのクラスター</a></nav>
+</header>
+<main>
+  <div class="bar">
+    <div class="seg" id="sort" role="group" aria-label="並べ替え"></div>
+    <button id="play" type="button">一時停止</button>
+  </div>
+  <div id="grid"></div>
+
+  <section class="read" aria-labelledby="h-sat">
+    <h2 id="h-sat">SAT動格コード</h2>
+    <p>観察者がよく着目した3つの動きを、モーションキャプチャの値から5段階で表します。例えば H1-E1-F2 は、頭の文字だけを並べて HEF とも書きます。</p>
+    <div id="sat"></div>
+  </section>
+  <section class="read" aria-labelledby="h-imp">
+    <h2 id="h-imp">明急定動格コード</h2>
+    <p>観察者が自由に付けた印象の言葉から、3つの印象をそれぞれ1文字で表します。○は、どちらとも確定しなかったことを示します。</p>
+    <div id="imp"></div>
+  </section>
+  <section class="read" aria-labelledby="h-note">
+    <h2 id="h-note">見るときの注意</h2>
+    <ul>
+      <li>SATの段階は、この11人の中での相対的な位置です。比べる集団が変われば、コードも変わります。</li>
+      <li>コードは歩き方の優劣や、健康状態、性格を示すものではありません。</li>
+      <li>動きが誰のものかを推測したり、特定したりしないでください。</li>
+      <li>歩き始めと歩き終わりを除いた約5秒を繰り返しています。体格や服装は、共通のマネキンに置き換えています。</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>表 凜明、木原 颯大、末澤 悠己、山木 翔太郎、ソン ヨンア（法政大学）。法政大学デザイン工学部 研究倫理委員会の承認を得て実施しました（D工2026-15）。収録したモーションデータ（BVH）は公開していません。</p>
+  <p><a href="https://github.com/Affective-Design-Lab/mocopi/tree/main/interaction2027">ファイル一式と利用条件（GitHub）</a>　<a href="../">研究の一覧</a></p>
+  <p>マネキンの3Dモデルは mocopi Receiver Plugin for Unity（Copyright 2025 Sony Corporation、Apache License 2.0）を変換したものです。ソニーの公式ページではありません。</p>
+</footer>
+<dialog id="dlg" aria-labelledby="d-id"><div id="d-in"></div></dialog>
+<script src="data/motions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "この資料を使う場合は、以下を引用してください。"
+type: dataset
+title: "動格オープンリソース：11人の歩行映像と動格コード"
+version: 0.1.0
+date-released: 2026-12-21
+license: MIT
+authors:
+  - family-names: "表"
+    given-names: "凜明"
+    affiliation: "法政大学"
+  - family-names: "木原"
+    given-names: "颯大"
+    affiliation: "法政大学"
+  - family-names: "末澤"
+    given-names: "悠己"
+    affiliation: "法政大学"
+  - family-names: "山木"
+    given-names: "翔太郎"
+    affiliation: "法政大学"
+  - family-names: "ソン"
+    given-names: "ヨンア"
+    affiliation: "法政大学"
+url: "https://affective-design-lab.github.io/mocopi/interaction2027/"
+repository-code: "https://github.com/Affective-Design-Lab/mocopi/tree/main/interaction2027"
