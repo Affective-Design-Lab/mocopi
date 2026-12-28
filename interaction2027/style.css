@@ -65,3 +65,6 @@ td.z{color:var(--sub)}
 .cl td:first-child{white-space:nowrap}
 .cl .tags{min-width:22em;line-height:1.7}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* SATコードの下付き数字。行の高さを変えない */
+sub{font-size:.62em;line-height:0;vertical-align:-.28em;margin-left:.04em}
