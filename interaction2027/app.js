@@ -53,7 +53,7 @@ function open(i) {
   const info = el('div'), h = el('h2', '', m.id), v = video(m), a = el('dl'), b = el('dl'); h.id = 'd-id';
   const hs = el('h3', '', `SAT（略すと ${short(m)}）`), hi = el('h3', '', '明急定'); hs.append(el('b', '', m.sat)); hi.append(el('b', '', m.imp));
   SAT.forEach((x, k) => row(a, x.name, 5, level(m, k), x.words[level(m, k)]));
-  IMP.forEach((x, k) => row(b, x.name, 3, sign(m, k) + 1, m.imp[k] === '○' ? '確定せず' : m.imp[k] === x.plus ? x.plusWord : x.minusWord));
+  IMP.forEach((x, k) => row(b, x.name, 3, sign(m, k) + 1, m.imp[k] === '○' ? '判定不可' : m.imp[k] === x.plus ? x.plusWord : x.minusWord));
   const nav = el('div', 'nav');
   for (const [t, f] of [['前へ', () => open(shown - 1)], ['次へ', () => open(shown + 1)], ['閉じる', () => dlg.close()]]) { const q = el('button', '', t); q.type = 'button'; q.onclick = f; nav.append(q); }
   info.append(h, hs, a, hi, b, nav); $('#d-in').replaceChildren(v, info);
@@ -66,6 +66,6 @@ dlg.onclose = () => $('#d-in').replaceChildren();
 /* コードの読み方 */
 const axis = (name, cells) => { const r = el('div', 'ax'), d = el('div'); for (const [c, w] of cells) { const s = el('span'); s.append(el('strong', '', c), el('small', '', w)); d.append(s); } r.append(el('b', '', name), d); return r; };
 $('#sat').append(...SAT.map(x => axis(`${x.key}　${x.name}`, x.codes.map((c, i) => [c, x.words[i]]))));
-$('#imp').append(...IMP.map(x => axis(x.name, [[x.minus, x.minusWord], ['○', '確定せず'], [x.plus, x.plusWord]])));
+$('#imp').append(...IMP.map(x => axis(x.name, [[x.minus, x.minusWord], ['○', '判定不可'], [x.plus, x.plusWord]])));
 draw();
 }
